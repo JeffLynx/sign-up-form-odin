@@ -1,0 +1,30 @@
+body {
+  display: flex;
+}
+
+.image-sidebar {
+  display: flex;
+  flex-direction: column;
+
+  background: white url("jimi-malmberg-3qDOU8wxpKE-unsplash.jpg");
+  color: white;
+}
+
+a {
+  color: white;
+}
+
+.header {
+  background-color: lightgray;
+}
+
+.sign-up {
+  background-color: white;
+  box-shadow: darkgrey;
+}
+
+.footer {
+  background-color: lightgray;
+}
+
+.button {}
