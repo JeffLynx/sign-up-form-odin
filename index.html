@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-
+    <div class="left-sidebar"></div>
     <div class="left-side">
       <div class="logo">
         <p>Jeff Lynx</p>
@@ -27,22 +27,23 @@
 
         <div class="main">
           <h3>Let's do this!</h3>
+          <p>(*) = required information</p>
           <div class="form-fields">
             <div class="form-col">
-              <label for="first_name">FIRST NAME:</label>
-              <input type="text" name="first_name" id="first_name">
-              <label for="mail">EMAIL</label>
-              <input type="email" name="mail" id="mail">
-              <label for="pwd">PASSWORD</label>
-              <input type="password" name="pwd" id="pwd"> 
+              <label for="first_name">FIRST NAME*:</label>
+              <input type="text" name="first_name" id="first_name" required>
+              <label for="mail">EMAIL:*</label>
+              <input type="email" name="mail" id="mail" required>
+              <label for="pwd">PASSWORD:*</label>
+              <input type="password" name="pwd" id="pwd" required> 
             </div>
             <div class="form-col">
-              <label for="last_name">LAST NAME</label>
-              <input type="text" name="last_name" id="last_name"> 
-              <label for="phone">PHONE NUMBER</label>
-              <input type="number" name="phone" id="phone">
-              <label for="pwd-conf">CONFIRM PASSWORD</label>
-              <input type="password" name="pwd-conf" id="pwd-conf">
+              <label for="last_name">LAST NAME*:</label>
+              <input type="text" name="last_name" id="last_name" required> 
+              <label for="phone">PHONE NUMBER:*</label>
+              <input type="number" name="phone" id="phone" required>
+              <label for="pwd-conf">CONFIRM PASSWORD:*</label>
+              <input type="password" name="pwd-conf" id="pwd-conf" required>
             </div>
           </div>
         </div>
@@ -51,9 +52,8 @@
           <button type="submit">CREATE ACCOUNT</button>
           <p>Already have an account? <a href="">Log in</a></p>
         </div>
-
       </form>
     </div>
-
+    <div class="right-sidebar"></div>
   </body>
 </html>

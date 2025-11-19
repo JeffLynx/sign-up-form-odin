@@ -1,3 +1,21 @@
+@font-face {
+  font-family: "handwriting";
+  src:
+    url("fonts/journal-webfont.woff2") format("woff2"),
+    url("fonts/journal-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "typewriter";
+  src:
+    url("fonts/momt___-webfont.woff2") format("woff2"),
+    url("fonts/momt___-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -7,9 +25,16 @@ body {
   display: flex;
 }
 
-.left-side {
+.left-sidebar,
+.right-sidebar {
   height: 100vh;
   width: 25vw;
+  background-color: black;
+}
+
+.left-side {
+  height: 100vh;
+  width: 35vw;
   background-image: url("jimi-malmberg-3qDOU8wxpKE-unsplash.jpg");
   background-size: cover;
 
@@ -38,6 +63,10 @@ body {
   justify-content: space-around;
 }
 
+.logo p {
+  font: 2em "handwriting";
+}
+
 .credit {
   color: lightgray;
   background-color: rgba(100, 100, 100, 0.5);
@@ -51,14 +80,62 @@ body {
 
 .right-side {
   height: 100vh;
-  width: 75vw;
+  width: 65vw;
 
   display: flex;
   flex-direction: column;
 }
 
+h2 {
+  font: 1em "typewriter",
+    monospace;
+}
+
+h3 {
+  font: 0.9em "typewriter",
+    monospace;
+}
+
+p {
+  font: 0.8em "typewriter";
+}
+
+.top {
+  background-color: darkgrey;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+
+  padding-left: 10px;
+  height: 25vh;
+}
+
 .form-fields {
   display: flex;
+}
+
+.main {
+  background-color: lightgray;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 10px;
+
+  margin-bottom: 5px;
+  box-shadow: 0 5px 5px dimgrey;
+  height: 50vh;
+}
+
+.main h3 {
+  margin-left: 10px;
+  margin-bottom: 20px;
+}
+
+.main p {
+  margin-left: 10px;
+  margin-bottom: 20px;
 }
 
 .form-col {
@@ -68,17 +145,80 @@ body {
 
 .form-col label {
   margin-left: 10px;
+  font: 0.8em "typewriter";
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
 }
 
 .form-col input[type="text"],
 .form-col input[type="email"],
 .form-col input[type="number"],
 .form-col input[type="password"] {
-  background-color: #FFFFFF;
+  background-color: lightgreen;
   border: 1px solid #D6D9DC;
   border-radius: 3px;
   margin-left: 10px;
   padding: 7px;
   font-size: 14px;
   width: 80%;
+}
+
+.form-col input[type="text"]:invalid,
+.form-col input[type="email"]:invalid,
+.form-col input[type="number"]:invalid,
+.form-col input[type="password"]:invalid {
+  background-color: palevioletred;
+  border: 1px solid #D6D9DC;
+  border-radius: 3px;
+  margin-left: 10px;
+  padding: 7px;
+  font-size: 14px;
+  width: 80%;
+}
+
+.bottom {
+  background-color: darkgrey;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  padding-left: 10px;
+
+  height: 24.5vh;
+}
+
+button {
+  font: 1em "handwriting";
+  font-size: 16px;
+  font-weight: bold;
+
+  color: #FFFFFF;
+  background-color: indianred;
+
+  border: none;
+  border-radius: 3px;
+
+  width: 25%;
+
+  margin-bottom: 10px;
+
+  padding-bottom: 5px;
+  padding-top: 5px;
+  padding-left: 10px;
+  padding-right: 10px;
+
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: palevioletred;
+}
+
+button:active {
+  background-color: darkred;
 }
